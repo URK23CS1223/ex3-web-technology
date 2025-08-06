@@ -1,0 +1,143 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+header {
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .title {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+header .search-box input {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+}
+
+.welcome {
+  padding: 40px 20px;
+  text-align: center;
+  background: #f7f7f7;
+}
+
+.welcome h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  background: #fff;
+  padding: 30px 0;
+}
+
+.gallery-item {
+  width: 30%;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:nth-child(1) { background-image: url('gallery1.jpg'); }
+.gallery-item:nth-child(2) { background-image: url('gallery2.jpg'); }
+.gallery-item:nth-child(3) { background-image: url('gallery3.jpg'); }
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+
+.caption {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.content-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+.content-box {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.content-box.reverse {
+  flex-direction: row-reverse;
+}
+
+.content-box img {
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  opacity: 0.95;
+}
+
+.content-box p {
+  width: 50%;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gallery-item {
+    width: 80%;
+  }
+
+  .content-box,
+  .content-box.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .content-box img,
+  .content-box p {
+    width: 100%;
+  }
+}
